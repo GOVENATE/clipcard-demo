@@ -1,0 +1,18 @@
+# Dependencias
+backend/vendor/
+frontend/node_modules/
+
+# Configuración local y secretos
+.env
+backend/.env
+frontend/.env
+
+# Base de datos local y caché
+backend/database/*.sqlite
+backend/database/*.sqlite.next
+backend/.phpunit.result.cache
+backend/storage/logs/*.log
+
+# Build y sistema
+frontend/dist/
+.DS_Store

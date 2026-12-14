@@ -1,0 +1,130 @@
+{
+ "title": "Casa Carmín Café",
+ "place_id": "ChIJq7AqypxX04UR-5m9XPbhmL4",
+ "cid": "13733975511900461563",
+ "data_id": "0x85d3579cca2ab0ab:0xbe98e1f65cbd99fb",
+ "address": "Av. Juriquilla 101-Loc 2, 76226 Juriquilla, Qro.",
+ "review_count": 128,
+ "review_rating": 4.6,
+ "reviews_per_rating": {
+  "1": 3,
+  "2": 2,
+  "3": 8,
+  "4": 14,
+  "5": 101
+ },
+ "user_reviews": [
+  {
+   "Name": "Cliente 1",
+   "ProfilePicture": "https://lh3.googleusercontent.com/a/x",
+   "Rating": 4,
+   "Description": "Muy buen café y atención.",
+   "Images": [
+    "https://lh3.googleusercontent.com/p/x"
+   ],
+   "When": "Hace 2 meses",
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WNlYzaEZlazEwTjBvM1VqUnBOVnBtUzFSQlVuYxAB",
+   "source": "Google",
+   "rating_scale": 5,
+   "rating_float": 4,
+   "author_url": "https://www.google.com/maps/contrib/1/reviews",
+   "posted_at_unix_micros": 1788544355434289,
+   "updated_at_unix_micros": 1788544355434289,
+   "language": "es",
+   "translated_lang": "",
+   "text_original": "Muy buen café y atención.",
+   "text_translated": "",
+   "published_at": "2026-09-04T17:52:35.434289Z"
+  },
+  {
+   "Name": "Cliente 2",
+   "ProfilePicture": "https://lh3.googleusercontent.com/a/x",
+   "Rating": 4,
+   "Description": "Lugar agradable, el pan pudo estar mejor.",
+   "Images": [
+    "https://lh3.googleusercontent.com/p/x"
+   ],
+   "When": "Hace 5 meses",
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOS2FXSTBiMHN5YUVVeVFqTnlZMGd6VERVMU9IYxAB",
+   "source": "Google",
+   "rating_scale": 5,
+   "rating_float": 4,
+   "author_url": "https://www.google.com/maps/contrib/2/reviews",
+   "posted_at_unix_micros": 1779046972242369,
+   "updated_at_unix_micros": 1779046972242369,
+   "language": "es",
+   "translated_lang": "",
+   "text_original": "Lugar agradable, el pan pudo estar mejor.",
+   "text_translated": "",
+   "published_at": "2026-05-17T19:42:52.242369Z"
+  },
+  {
+   "Name": "Cliente 3",
+   "ProfilePicture": "https://lh3.googleusercontent.com/a/x",
+   "Rating": 5,
+   "Description": "Excelente servicio, volveremos.",
+   "Images": [
+    "https://lh3.googleusercontent.com/p/x"
+   ],
+   "When": "Hace 6 meses",
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwaGMxVklMVXBOWTFaWFZWUmpXR0ZsY1VwNFdVRRAB",
+   "source": "Google",
+   "rating_scale": 5,
+   "rating_float": 5,
+   "author_url": "https://www.google.com/maps/contrib/3/reviews",
+   "posted_at_unix_micros": 1778475681976375,
+   "updated_at_unix_micros": 1778475681976375,
+   "language": "es",
+   "translated_lang": "",
+   "text_original": "Excelente servicio, volveremos.",
+   "text_translated": "",
+   "published_at": "2026-05-11T05:01:21.976375Z"
+  },
+  {
+   "Name": "Cliente 4",
+   "ProfilePicture": "https://lh3.googleusercontent.com/a/x",
+   "Rating": 5,
+   "Description": "Buen ambiente para trabajar.",
+   "Images": [
+    "https://lh3.googleusercontent.com/p/x"
+   ],
+   "When": "Hace 6 meses",
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kNGJscFZRWGhJUkVkMFJGcGxZM2h1WTFGeWNVRRAB",
+   "source": "Google",
+   "rating_scale": 5,
+   "rating_float": 5,
+   "author_url": "https://www.google.com/maps/contrib/4/reviews",
+   "posted_at_unix_micros": 1776223989023293,
+   "updated_at_unix_micros": 1776224303001903,
+   "language": "es",
+   "translated_lang": "",
+   "text_original": "Buen ambiente para trabajar.",
+   "text_translated": "",
+   "published_at": "2026-04-15T03:33:09.023293Z"
+  },
+  {
+   "Name": "Cliente 5",
+   "ProfilePicture": "https://lh3.googleusercontent.com/a/x",
+   "Rating": 5,
+   "Description": "Bebidas deliciosas.",
+   "Images": [
+    "https://lh3.googleusercontent.com/p/x"
+   ],
+   "When": "Hace 2 meses",
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVQzcHRTSGxhWVRKT1RXSldabDh6UnpaZlozYxAB",
+   "source": "Google",
+   "rating_scale": 5,
+   "rating_float": 5,
+   "author_url": "https://www.google.com/maps/contrib/5/reviews",
+   "posted_at_unix_micros": 1787444705870075,
+   "updated_at_unix_micros": 1787444705870075,
+   "language": "es",
+   "translated_lang": "",
+   "text_original": "Bebidas deliciosas.",
+   "text_translated": "",
+   "published_at": "2026-08-23T00:25:05.870075Z"
+  }
+ ],
+ "user_reviews_extended": null,
+ "link": "https://www.google.com/maps/place/Casa+Carm%C3%ADn+Caf%C3%A9/@20.7068419,-100.4602728,17z/data=!3m1!4b1!4m6!3m5!1s0x85d3579cca2ab0ab:0xbe98e1f65cbd99fb!8m2!3d20.7068419!4d-100.4602728!16s%2Fg%2F11x66470zy?hl=es&entry=ttu&g_ep=EgoyMDI2MTEwOS4wIKXMDSoASAFQAw%3D%3D"
+}
